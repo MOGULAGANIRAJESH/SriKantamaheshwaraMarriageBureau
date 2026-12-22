@@ -2643,3 +2643,79 @@ html[lang="te"] .brand-name {
         border-radius: 12px;
     }
 }
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer h2 {
+    color: #f5c542;
+    margin-bottom: 10px;
+}
+
+
+
+
+
+.social-links a:hover {
+    /* background: #321bb5; */
+    transform: translateY(-3px);
+}
+
+
+
+@media (max-width: 600px) {
+    .social-links a {
+        margin: 5px;
+        padding: 8px 12px;
+    }
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.facebook { background: #1877f2; }
+.instagram { background: #e1306c; }
+.linkedin { background: #0a66c2; }
+.whatsapp { background: #25d366; }
+.email { background: #ea4335; }
+
+.social-links a:hover {
+    transform: translateY(-6px) scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.footer p {
+    text-align: center;
+    margin: 15px auto;
+    width: 100%;
+    font-size: 14px;
+    color: #fff;
+}
+
