@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" role="img" aria-label="Decorative heritage illustration representing two families uniting under an auspicious golden temple arch">
+  <defs>
+    <linearGradient id="courtBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF3E4"/>
+      <stop offset="55%" stop-color="#F2E2C9"/>
+      <stop offset="100%" stop-color="#E6CFAF"/>
+    </linearGradient>
+    <linearGradient id="archMaroon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7B1B2A"/>
+      <stop offset="100%" stop-color="#4A0C16"/>
+    </linearGradient>
+    <linearGradient id="archGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6DC97"/>
+      <stop offset="50%" stop-color="#C89536"/>
+      <stop offset="100%" stop-color="#8F651D"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FFF4D0" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#E8BE6E" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C89536" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="550" fill="url(#courtBg)"/>
+  <circle cx="400" cy="235" r="260" fill="url(#sunGlow)"/>
+
+  <!-- Subtle Courtyard Pillars -->
+  <g fill="url(#archMaroon)" opacity="0.94">
+    <rect x="64" y="130" width="44" height="360" rx="6"/>
+    <rect x="692" y="130" width="44" height="360" rx="6"/>
+    <!-- Pillar bases -->
+    <rect x="50" y="476" width="72" height="24" rx="4" fill="url(#archGold)"/>
+    <rect x="678" y="476" width="72" height="24" rx="4" fill="url(#archGold)"/>
+    <!-- Pillar capitals -->
+    <rect x="52" y="114" width="68" height="22" rx="4" fill="url(#archGold)"/>
+    <rect x="680" y="114" width="68" height="22" rx="4" fill="url(#archGold)"/>
+  </g>
+
+  <!-- Grand Overhead Scalloped Mandapa Arch -->
+  <path d="M98 134 C190 22 610 22 702 134" fill="none" stroke="url(#archMaroon)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M98 134 C190 22 610 22 702 134" fill="none" stroke="url(#archGold)" stroke-width="3" stroke-dasharray="10 8"/>
+
+  <!-- Central Sacred Garland & Bells -->
+  <path d="M168 122 Q400 205 632 122" fill="none" stroke="#DFB55E" stroke-width="2.2"/>
+  <g fill="#6B1422">
+    <circle cx="245" cy="146" r="6"/><circle cx="305" cy="160" r="6"/>
+    <circle cx="400" cy="168" r="8" fill="#C89536"/>
+    <circle cx="495" cy="160" r="6"/><circle cx="555" cy="146" r="6"/>
+  </g>
+
+  <!-- Twin Family Lotus Medallions uniting in center -->
+  <!-- Left Family Crest -->
+  <g transform="translate(285, 315)">
+    <circle r="88" fill="#FFFFFF" fill-opacity="0.72" stroke="url(#archGold)" stroke-width="2.5"/>
+    <circle r="76" fill="none" stroke="#7B1B2A" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+    <g fill="#6B1422" opacity="0.86">
+      <path d="M0 -42 C-16 -20 -16 8 0 28 C16 8 16 -20 0 -42Z"/>
+      <path d="M0 28 C-26 22 -38 4 -34 -18 C-18 -8 -8 8 0 28Z" opacity="0.72"/>
+      <path d="M0 28 C26 22 38 4 34 -18 C18 -8 8 8 0 28Z" opacity="0.72"/>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#6B1422" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="1.4">FAMILY ONE</text>
+  </g>
+
+  <!-- Right Family Crest -->
+  <g transform="translate(515, 315)">
+    <circle r="88" fill="#FFFFFF" fill-opacity="0.72" stroke="url(#archGold)" stroke-width="2.5"/>
+    <circle r="76" fill="none" stroke="#7B1B2A" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+    <g fill="#9A7024" opacity="0.9">
+      <path d="M0 -42 C-16 -20 -16 8 0 28 C16 8 16 -20 0 -42Z"/>
+      <path d="M0 28 C-26 22 -38 4 -34 -18 C-18 -8 -8 8 0 28Z" opacity="0.74"/>
+      <path d="M0 28 C26 22 38 4 34 -18 C18 -8 8 8 0 28Z" opacity="0.74"/>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#6B1422" font-family="Georgia, serif" font-size="13" font-weight="bold" letter-spacing="1.4">FAMILY TWO</text>
+  </g>
+
+  <!-- Glowing Union Knot / Heart connecting both medallions -->
+  <g transform="translate(400, 315)">
+    <circle r="44" fill="#6B1422" stroke="#F6DC97" stroke-width="3"/>
+    <path d="M0 14 C-18 2 -22 -14 -10 -19 C-3 -22 0 -15 0 -12 C0 -15 3 -22 10 -19 C22 -14 18 2 0 14Z" fill="#DFB55E"/>
+  </g>
+
+  <!-- Floor Rangoli / Kolam Motif -->
+  <ellipse cx="400" cy="482" rx="220" ry="20" fill="none" stroke="#C89536" stroke-width="1.6" stroke-dasharray="8 6"/>
+  <ellipse cx="400" cy="482" rx="145" ry="12" fill="none" stroke="#6B1422" stroke-opacity="0.35" stroke-width="1.2"/>
+</svg>

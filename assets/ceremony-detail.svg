@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Auspicious South Indian wedding brass thali illustration with lotus mandala, glowing diya, turmeric, kumkum, and jasmine garland">
+  <defs>
+    <linearGradient id="teakBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3E1218"/>
+      <stop offset="50%" stop-color="#5B1420"/>
+      <stop offset="100%" stop-color="#2E0B11"/>
+    </linearGradient>
+    <radialGradient id="platterBrass" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#FCE7AE"/>
+      <stop offset="45%" stop-color="#D7A74C"/>
+      <stop offset="85%" stop-color="#A57726"/>
+      <stop offset="100%" stop-color="#7A5416"/>
+    </radialGradient>
+    <radialGradient id="warmCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE394" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFE394" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silkFold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8F1D2C"/>
+      <stop offset="100%" stop-color="#4D0C16"/>
+    </linearGradient>
+    <linearGradient id="diyaFlame" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#EA6718"/>
+      <stop offset="60%" stop-color="#FCC13A"/>
+      <stop offset="100%" stop-color="#FFFBE0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#teakBg)"/>
+
+  <!-- Draped Kanchipuram Silk corner borders -->
+  <path d="M0 0 L310 0 L180 600 L0 600 Z" fill="url(#silkFold)" opacity="0.65"/>
+  <path d="M265 0 L282 0 L152 600 L135 600 Z" fill="#DFB55E" opacity="0.65"/>
+  <path d="M286 0 L292 0 L162 600 L156 600 Z" fill="#FBE5A2" opacity="0.45"/>
+
+  <path d="M800 0 L610 0 L800 320 Z" fill="#DFB55E" opacity="0.14"/>
+  <rect x="24" y="24" width="752" height="552" rx="18" fill="none" stroke="#DFB55E" stroke-opacity="0.32" stroke-width="1.5"/>
+  <rect x="34" y="34" width="732" height="532" rx="12" fill="none" stroke="#DFB55E" stroke-opacity="0.16" stroke-dasharray="6 6"/>
+
+  <!-- Soft golden ambience -->
+  <circle cx="430" cy="300" r="250" fill="url(#warmCenter)"/>
+
+  <!-- Ornate Brass Wedding Platter (Thali) -->
+  <g transform="translate(430, 300)">
+    <circle r="205" fill="#210509" fill-opacity="0.48" transform="translate(10, 14)"/>
+    <circle r="200" fill="url(#platterBrass)"/>
+    <circle r="184" fill="#6E1824" stroke="#FBE5A2" stroke-width="2" stroke-opacity="0.72"/>
+    <circle r="172" fill="none" stroke="#DFB55E" stroke-width="1.2" stroke-dasharray="4 6"/>
+
+    <!-- Jasmine & Marigold Garland Circle -->
+    <g>
+      <circle cx="0" cy="-146" r="14" fill="#FAF5EA"/><circle cx="56" cy="-135" r="13" fill="#F3A62E"/>
+      <circle cx="104" cy="-103" r="14" fill="#FAF5EA"/><circle cx="136" cy="-54" r="13" fill="#F3A62E"/>
+      <circle cx="146" cy="0" r="14" fill="#FAF5EA"/><circle cx="135" cy="56" r="13" fill="#F3A62E"/>
+      <circle cx="103" cy="104" r="14" fill="#FAF5EA"/><circle cx="54" cy="136" r="13" fill="#F3A62E"/>
+      <circle cx="0" cy="146" r="14" fill="#FAF5EA"/><circle cx="-56" cy="135" r="13" fill="#F3A62E"/>
+      <circle cx="-104" cy="103" r="14" fill="#FAF5EA"/><circle cx="-136" cy="54" r="13" fill="#F3A62E"/>
+      <circle cx="-146" cy="0" r="14" fill="#FAF5EA"/><circle cx="-135" cy="-56" r="13" fill="#F3A62E"/>
+      <circle cx="-103" cy="-104" r="14" fill="#FAF5EA"/><circle cx="-54" cy="-136" r="13" fill="#F3A62E"/>
+    </g>
+
+    <!-- Sacred inner lotus mandala -->
+    <g fill="#DFB55E" fill-opacity="0.24" stroke="#FCE7AE" stroke-width="1">
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(0)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(30)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(60)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(90)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(120)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(150)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(180)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(210)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(240)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(270)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(300)"/>
+      <path d="M0 -110 C-18 -76 -18 -38 0 -10 C18 -38 18 -76 0 -110Z" transform="rotate(330)"/>
+    </g>
+
+    <!-- Turmeric & Kumkum silver bowls -->
+    <g transform="translate(-62, 54)">
+      <circle r="34" fill="#E8E4DC" stroke="#BFB7A8" stroke-width="2"/>
+      <circle r="27" fill="#E6AE1E"/>
+      <ellipse cx="-6" cy="-6" rx="9" ry="5" fill="#FFD34E" opacity="0.55"/>
+    </g>
+    <g transform="translate(62, 54)">
+      <circle r="34" fill="#E8E4DC" stroke="#BFB7A8" stroke-width="2"/>
+      <circle r="27" fill="#B81D24"/>
+      <ellipse cx="-6" cy="-6" rx="9" ry="5" fill="#E64A4A" opacity="0.5"/>
+    </g>
+
+    <!-- Betel leaves on top right -->
+    <g fill="#2A6E43" stroke="#75B582" stroke-width="1" transform="translate(56, -64) rotate(22)">
+      <path d="M0 32 C-24 12 -28 -18 0 -38 C28 -18 24 12 0 32Z"/>
+      <path d="M0 -30 L0 26" stroke="#75B582" stroke-width="0.9"/>
+    </g>
+    <g fill="#225936" stroke="#64A372" stroke-width="1" transform="translate(-56, -60) rotate(-25)">
+      <path d="M0 32 C-24 12 -28 -18 0 -38 C28 -18 24 12 0 32Z"/>
+      <path d="M0 -30 L0 26" stroke="#64A372" stroke-width="0.9"/>
+    </g>
+
+    <!-- Central Glowing Brass Oil Diya -->
+    <g transform="translate(0, -10)">
+      <circle r="54" fill="url(#warmCenter)"/>
+      <circle r="36" fill="url(#platterBrass)" stroke="#FFF2C2" stroke-width="1.5"/>
+      <path d="M0 -44 C-10 -24 -12 -6 0 4 C12 -6 10 -24 0 -44Z" fill="url(#diyaFlame)"/>
+      <circle cx="0" cy="-12" r="4.5" fill="#FFFDF2"/>
+    </g>
+  </g>
+
+  <!-- Subtle corner decorative diamonds -->
+  <g fill="#DFB55E" opacity="0.8">
+    <path d="M56 56 L64 48 L72 56 L64 64 Z"/>
+    <path d="M728 56 L736 48 L744 56 L736 64 Z"/>
+    <path d="M56 544 L64 536 L72 544 L64 552 Z"/>
+    <path d="M728 544 L736 536 L744 544 L736 552 Z"/>
+  </g>
+
+  <!-- Editorial silk band caption -->
+  <text x="115" y="535" fill="#FBE5A2" font-family="Georgia, serif" font-style="italic" font-size="22" letter-spacing="1.2">
+    Tradition • Purity • Blessing
+  </text>
+</svg>
